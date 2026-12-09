@@ -135,6 +135,7 @@ All notable changes to this project will be documented in this file.
 - **Academic Integrity:** template code `academicintegrity` with logo `/shared/ugaonline/templates/academicintegrity/img/AcademicIntegrity_logo_Formal_CW.svg` and default link `integrity.uga.edu`.
 - **Franklin College of Arts and Sciences:** template code `franklin` with logo `/shared/ugaonline/templates/franklin/img/FRANKLIN_logo_ExtremeHorizontal_CW.svg` and default link `franklin.uga.edu`.
 - **School of Law:** template code `law` with logo `/shared/ugaonline/templates/law/img/LAW_logo_Formal_CW.svg` and default link `law.uga.edu`.
+- **Mary Frances Early College of Education:** template code `education` with logo `/shared/ugaonline/templates/education/img/COE_logo_Banner_CW.png` and default link `coe.uga.edu`. Upload the logo to Manage Files before deploying the bundle.
 - Optional **`name`** attribute as alias for **`program`** (e.g. `name="terry"`); if both are set, `program` wins. Demos and setup text updated.
 - Fixed: legacy flat-JSON footer data (logo fields at the payload root instead of nested under `logo`) failed to parse under the stricter `FooterData` type. Added a `FlatLogoFooterFields`/`FooterRawPayload` type so both the nested and legacy flat shapes are accepted.
 
